@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>サヒ派遣株式会社</title>
+  <link rel="stylesheet" href="css/mystyle.css">
+</head>
+<body>
+  <header>
+    <h1>サヒ派遣株式会社</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="company.html">会社概要</a></li>
+        <li><a href="point.html">強み</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>ようこそ！</h2>
+    <p>私たちは信頼できる人材派遣サービスを提供しています。</p>
+
+    <!-- ✅ スライドショー -->
+    <div class="slideshow-container">
+      <div class="slide fade">
+        <img src="image/divercity.jpg" alt="イメージ1">
+      </div>
+      <div class="slide fade">
+        <img src="image/niranjan.JPG" alt="イメージ2">
+      </div>
+      <div class="slide fade">
+        <img src="image/shahi.JPG" alt="イメージ3">
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 サヒ派遣株式会社</p>
+  </footer>
+
+  <!-- ✅ スライドショー用スクリプト -->
+  <script>
+    let slideIndex = 0;
+    showSlides();
+
+    function showSlides() {
+      let slides = document.getElementsByClassName("slide");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1 }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(showSlides, 3000); // 3秒ごとに切り替え
+    }
+  </script>
+</body>
+</html>
